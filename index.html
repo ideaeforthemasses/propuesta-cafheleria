@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CafhéLeria | Cafetería Artesanal & Postres en Iztapalapa</title>
+    <meta name="description" content="Disfruta del mejor café, malteadas y postres artesanales en Leyes de Reforma 1ra Secc, Iztapalapa. Calificados con 4.7 estrellas por más de 2,300 clientes.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    },
+                    colors: {
+                        coffee: {
+                            50: '#fdf8f6',
+                            100: '#f2e8e5',
+                            200: '#eaddd7',
+                            300: '#e0cec7',
+                            400: '#d2bab0',
+                            500: '#bfa094',
+                            600: '#a18072',
+                            700: '#846358',
+                            800: '#4a3228',
+                            900: '#2c1a12',
+                        },
+                        cream: '#faf6f0',
+                        caramel: '#c87d4b'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-cream text-coffee-900 antialiased selection:bg-caramel selection:text-white">
+
+    <!-- Banner de Vista Previa (Opcional para tu presentación al cliente) -->
+    <div class="bg-coffee-900 text-coffee-100 text-xs py-2 px-4 text-center flex items-center justify-center gap-2 border-b border-coffee-800">
+        <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span><strong>Propuesta de Sitio Web Oficial</strong> para CafhéLeria &bull; Diseño optimizado para atraer más clientes locales</span>
+    </div>
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-50 bg-cream/90 backdrop-blur-md border-b border-coffee-200/60">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Logo -->
+            <a href="#" class="flex items-center gap-2.5 group">
+                <div class="w-10 h-10 rounded-xl bg-coffee-800 text-cream flex items-center justify-center shadow-sm group-hover:bg-caramel transition-colors">
+                    <i data-lucide="coffee" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <span class="font-serif text-2xl font-bold tracking-tight text-coffee-900 block leading-none">CafhéLeria</span>
+                    <span class="text-[11px] uppercase tracking-widest text-coffee-600 font-semibold">Café & Postres</span>
+                </div>
+            </a>
+
+            <!-- Desktop Menu -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-coffee-800">
+                <a href="#especialidades" class="hover:text-caramel transition-colors">Especialidades</a>
+                <a href="#resenas" class="hover:text-caramel transition-colors">Reseñas (4.7 ★)</a>
+                <a href="#ubicacion" class="hover:text-caramel transition-colors">Ubicación y Horarios</a>
+            </nav>
+
+            <!-- CTA Button -->
+            <div class="flex items-center gap-3">
+                <a href="#ubicacion" class="hidden sm:inline-flex items-center gap-2 text-sm font-semibold text-coffee-800 hover:text-caramel px-3 py-2 transition-colors">
+                    <i data-lucide="map-pin" class="w-4 h-4 text-caramel"></i>
+                    Cómo llegar
+                </a>
+                <a href="https://wa.me/525500000000?text=Hola%20CafhéLeria,%20me%20gustaría%20hacer%20un%20pedido" target="_blank" class="inline-flex items-center gap-2 bg-coffee-800 hover:bg-coffee-900 text-white text-sm font-semibold px-5 py-2.5 rounded-full shadow-sm transition-all hover:shadow">
+                    <i data-lucide="message-circle" class="w-4 h-4 text-emerald-400"></i>
+                    <span>Pedir / Reservar</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden pt-10 pb-16 lg:pt-20 lg:pb-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Text Content -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <!-- Google Rating Pill -->
+                    <div class="inline-flex items-center gap-2 bg-white border border-coffee-200 px-4 py-1.5 rounded-full shadow-sm">
+                        <div class="flex text-amber-400">
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <span class="text-xs font-bold text-coffee-900">4.7 / 5.0</span>
+                        <span class="text-xs text-coffee-600 border-l border-coffee-200 pl-2">+2,300 reseñas en Google</span>
+                    </div>
+
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-coffee-900 leading-[1.12]">
+                        El rincón favorito del café y los postres en <span class="text-caramel italic">Iztapalapa</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-coffee-700 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Más de dos mil visitantes nos respaldan. Ven a disfrutar de café recién preparado, bebidas frías, crepas y postres artesanales en un ambiente cálido en Leyes de Reforma.
+                    </p>
+
+                    <!-- Action Buttons -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#especialidades" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-caramel hover:bg-amber-700 text-white font-semibold px-7 py-3.5 rounded-full shadow-md transition-all">
+                            <span>Ver nuestro menú</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                        <a href="https://maps.google.com/?q=CafhéLeria+C.+12+228+B+Leyes+de+Reforma+1ra+Secc+Iztapalapa" target="_blank" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-coffee-50 text-coffee-900 border border-coffee-200 font-semibold px-7 py-3.5 rounded-full transition-all">
+                            <i data-lucide="navigation" class="w-4 h-4 text-caramel"></i>
+                            <span>Abrir en Google Maps</span>
+                        </a>
+                    </div>
+
+                    <!-- Quick Info Badges -->
+                    <div class="pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-6 text-xs sm:text-sm text-coffee-700 font-medium">
+                        <div class="flex items-center gap-2">
+                            <i data-lucide="clock" class="w-4 h-4 text-caramel"></i>
+                            <span>Mar - Sáb: 1:00 PM – 8:00 PM</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i data-lucide="map-pin" class="w-4 h-4 text-caramel"></i>
+                            <span>C. 12 #228 B, Leyes de Reforma</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Image Collage -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white aspect-[4/5] max-w-md mx-auto">
+                        <img src="img/main-img-cf.jpg" alt="Ambiente acogedor de cafetería y café latte" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-coffee-900/70 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-5 left-5 right-5 text-white">
+                            <p class="text-xs uppercase tracking-wider text-coffee-200 font-semibold">Favorito del vecindario</p>
+                            <p class="font-serif text-xl font-bold">Café de especialidad, frappés y repostería al momento</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Floating Card -->
+                    <div class="hidden sm:flex items-center gap-3 bg-white p-4 rounded-2xl shadow-xl border border-coffee-100 absolute -bottom-6 -left-6 max-w-xs">
+                        <div class="w-12 h-12 rounded-full bg-amber-100 text-amber-600 flex items-center justify-center shrink-0">
+                            <i data-lucide="award" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm font-bold text-coffee-900">Top en Leyes de Reforma</p>
+                            <p class="text-xs text-coffee-600">Excelente relación calidad y precio</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Especialidades / Menú Destacado -->
+    <section id="especialidades" class="py-16 lg:py-24 bg-white border-y border-coffee-200/60">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-xs font-bold uppercase tracking-widest text-caramel">Lo más pedido</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-coffee-900 mt-2">Nuestras Especialidades</h2>
+                <p class="text-coffee-600 mt-3 text-sm sm:text-base">Preparadas al momento con ingredientes frescos para acompañar tus tardes con amigos, pareja o familia.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="group rounded-2xl bg-cream border border-coffee-200/70 overflow-hidden hover:shadow-lg transition-all">
+                    <div class="aspect-[16/10] overflow-hidden">
+                        <img src="img/sec2-1.jpg" alt="Café Espresso y Latte Art" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-2">
+                            <h3 class="font-serif text-xl font-bold text-coffee-900">Barra de Café Caliente</h3>
+                            <span class="text-xs font-semibold bg-coffee-200/60 text-coffee-800 px-2.5 py-1 rounded-full">Clásicos</span>
+                        </div>
+                        <p class="text-sm text-coffee-700 leading-relaxed mb-4">Americano, Capuchino, Latte saborizado, Mocha y chocolate caliente artesanal con espuma cremosa.</p>
+                        <ul class="text-xs text-coffee-600 space-y-1.5 border-t border-coffee-200 pt-3">
+                            <li class="flex justify-between"><span>Latte Vainilla / Caramelo</span> <span class="font-semibold text-coffee-900">Disponible</span></li>
+                            <li class="flex justify-between"><span>Capuchino Tradicional</span> <span class="font-semibold text-coffee-900">Disponible</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="group rounded-2xl bg-cream border border-coffee-200/70 overflow-hidden hover:shadow-lg transition-all">
+                    <div class="aspect-[16/10] overflow-hidden">
+                        <img src="img/sec2-2.jpg" alt="Frappés y malteadas" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-2">
+                            <h3 class="font-serif text-xl font-bold text-coffee-900">Frappés y Malteadas</h3>
+                            <span class="text-xs font-semibold bg-amber-100 text-amber-800 px-2.5 py-1 rounded-full">Los Favoritos</span>
+                        </div>
+                        <p class="text-sm text-coffee-700 leading-relaxed mb-4">Bebidas frías ultra cremosas coronadas con crema batida, galletas, chocolate y toppings especiales.</p>
+                        <ul class="text-xs text-coffee-600 space-y-1.5 border-t border-coffee-200 pt-3">
+                            <li class="flex justify-between"><span>Frappé Oreo / Ferrero</span> <span class="font-semibold text-coffee-900">Popular</span></li>
+                            <li class="flex justify-between"><span>Malteadas Especiales</span> <span class="font-semibold text-coffee-900">Popular</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="group rounded-2xl bg-cream border border-coffee-200/70 overflow-hidden hover:shadow-lg transition-all">
+                    <div class="aspect-[16/10] overflow-hidden">
+                        <img src="img/sec2-3.jpg" alt="Crepas y postres artesanales" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-2">
+                            <h3 class="font-serif text-xl font-bold text-coffee-900">Crepas, Waffles y Postres</h3>
+                            <span class="text-xs font-semibold bg-coffee-200/60 text-coffee-800 px-2.5 py-1 rounded-full">Dulce & Salado</span>
+                        </div>
+                        <p class="text-sm text-coffee-700 leading-relaxed mb-4">Crepas dulces con fruta fresca, Nutella o cajeta, opciones saladas y rebanadas de pastel del día.</p>
+                        <ul class="text-xs text-coffee-600 space-y-1.5 border-t border-coffee-200 pt-3">
+                            <li class="flex justify-between"><span>Crepas Dulces y Saladas</span> <span class="font-semibold text-coffee-900">Al momento</span></li>
+                            <li class="flex justify-between"><span>Pasteles y Snacks</span> <span class="font-semibold text-coffee-900">Al momento</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA Menú completo -->
+            <div class="mt-12 text-center">
+                <a href="https://wa.me/525500000000?text=Hola%20CafhéLeria,%20¿me%20pueden%20enviar%20su%20menú%20completo?" target="_blank" class="inline-flex items-center gap-2 bg-coffee-900 hover:bg-coffee-800 text-white text-sm font-semibold px-6 py-3 rounded-full transition-colors">
+                    <i data-lucide="file-text" class="w-4 h-4 text-caramel"></i>
+                    <span>Solicitar menú completo por WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prueba Social / Reseñas de Google -->
+    <section id="resenas" class="py-16 lg:py-24 bg-cream">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-caramel">Opiniones Verificadas</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-coffee-900 mt-2">Lo que dicen nuestros clientes</h2>
+                </div>
+                <div class="bg-white px-5 py-3 rounded-2xl border border-coffee-200 flex items-center gap-4 shadow-sm">
+                    <div class="text-3xl font-bold text-coffee-900">4.7</div>
+                    <div>
+                        <div class="flex text-amber-400">
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <p class="text-xs text-coffee-600 mt-0.5">Basado en <strong>2,300+ reseñas</strong> en Google</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Review 1 -->
+                <div class="bg-white p-6 rounded-2xl border border-coffee-200/80 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-amber-400 mb-3">
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <p class="text-sm text-coffee-800 italic leading-relaxed">"Un lugar súper agradable y acogedor en la zona. Los frappés y las crepas están deliciosos y los precios son muy accesibles. Sin duda regresamos."</p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-coffee-100 flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-full bg-coffee-800 text-white flex items-center justify-center font-bold text-xs">MR</div>
+                        <div>
+                            <p class="text-xs font-bold text-coffee-900">Cliente Local</p>
+                            <p class="text-[11px] text-coffee-500">Reseña en Google Maps</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-white p-6 rounded-2xl border border-coffee-200/80 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-amber-400 mb-3">
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <p class="text-sm text-coffee-800 italic leading-relaxed">"Excelente atención desde que llegas. El café tiene muy buen sabor y la variedad de postres es genial para pasar la tarde platicando."</p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-coffee-100 flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-full bg-caramel text-white flex items-center justify-center font-bold text-xs">AG</div>
+                        <div>
+                            <p class="text-xs font-bold text-coffee-900">Visitante Frecuente</p>
+                            <p class="text-[11px] text-coffee-500">Reseña en Google Maps</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-white p-6 rounded-2xl border border-coffee-200/80 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-amber-400 mb-3">
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <p class="text-sm text-coffee-800 italic leading-relaxed">"La mejor cafetería de Leyes de Reforma. Siempre está limpio, bien atendido y todo lo que hemos probado nos ha encantado."</p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-coffee-100 flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-full bg-coffee-600 text-white flex items-center justify-center font-bold text-xs">LC</div>
+                        <div>
+                            <p class="text-xs font-bold text-coffee-900">Local Guide</p>
+                            <p class="text-[11px] text-coffee-500">Reseña en Google Maps</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ubicación y Horarios -->
+    <section id="ubicacion" class="py-16 lg:py-24 bg-coffee-900 text-cream">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10 items-center">
+                
+                <!-- Info -->
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-xs font-bold uppercase tracking-widest text-caramel">Visítanos</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">Te esperamos en CafhéLeria</h2>
+                    <p class="text-coffee-200 text-sm leading-relaxed">
+                        Ven a disfrutar de una tarde tranquila en el corazón de Leyes de Reforma 1ra Sección. Ideal para venir solo, en pareja o con amigos.
+                    </p>
+
+                    <div class="space-y-4 pt-2">
+                        <!-- Dirección -->
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-10 h-10 rounded-xl bg-coffee-800 flex items-center justify-center shrink-0 text-caramel">
+                                <i data-lucide="map-pin" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-white text-sm">Dirección</h3>
+                                <p class="text-coffee-200 text-sm mt-0.5">C. 12 228 B, Leyes de Reforma 1ra Secc, Iztapalapa, 09310 Ciudad de México, CDMX</p>
+                            </div>
+                        </div>
+
+                        <!-- Horarios -->
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-10 h-10 rounded-xl bg-coffee-800 flex items-center justify-center shrink-0 text-caramel">
+                                <i data-lucide="clock" class="w-5 h-5"></i>
+                            </div>
+                            <div class="w-full">
+                                <h3 class="font-semibold text-white text-sm">Horarios de Atención</h3>
+                                <ul class="text-coffee-200 text-sm mt-1 space-y-1">
+                                    <li class="flex justify-between max-w-xs"><span>Lunes:</span> <span class="text-rose-300 font-medium">Cerrado</span></li>
+                                    <li class="flex justify-between max-w-xs"><span>Martes a Sábado:</span> <span class="text-white font-medium">1:00 PM – 8:00 PM</span></li>
+                                    <li class="flex justify-between max-w-xs"><span>Domingo:</span> <span class="text-white font-medium">1:00 PM – 6:30 PM</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-4 flex flex-wrap gap-3">
+                        <a href="https://maps.google.com/?q=CafhéLeria+C.+12+228+B+Leyes+de+Reforma+1ra+Secc+Iztapalapa" target="_blank" class="inline-flex items-center gap-2 bg-caramel hover:bg-amber-600 text-white text-sm font-semibold px-6 py-3 rounded-full transition-colors">
+                            <i data-lucide="navigation" class="w-4 h-4"></i>
+                            <span>Cómo llegar con Google Maps</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Mapa Embebido -->
+                <div class="lg:col-span-7">
+                    <div class="rounded-3xl overflow-hidden border-4 border-coffee-800 shadow-2xl h-80 sm:h-96 bg-coffee-800">
+                        <iframe 
+                            src="https://maps.google.com/maps?q=Cafh%C3%A9Leria%20C.%2012%20228%20B,%20Leyes%20de%20Reforma%201ra%20Secc,%20Iztapalapa&t=&z=16&ie=UTF8&iwloc=&output=embed" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Ubicación de CafhéLeria en Google Maps">
+                        </iframe>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-coffee-950 text-coffee-400 py-8 border-t border-coffee-800/80 text-xs">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-2 text-coffee-200 font-semibold">
+                <i data-lucide="coffee" class="w-4 h-4 text-caramel"></i>
+                <span>CafhéLeria &bull; Iztapalapa, CDMX</span>
+            </div>
+            <p class="text-center sm:text-right">
+                Propuesta visual de sitio web oficial &bull; Información sincronizada con Google Maps
+            </p>
+        </div>
+    </footer>
+
+    <!-- Botón Flotante de WhatsApp -->
+    <a href="https://wa.me/525500000000?text=Hola%20CafhéLeria,%20vi%20su%20página%20web%20y%20quiero%20más%20información" target="_blank" aria-label="Contactar por WhatsApp" class="fixed bottom-5 right-5 z-50 bg-emerald-600 hover:bg-emerald-500 text-white p-3.5 rounded-full shadow-xl hover:scale-105 transition-all flex items-center gap-2">
+        <i data-lucide="message-circle" class="w-6 h-6"></i>
+        <span class="hidden sm:inline text-sm font-semibold pr-1">WhatsApp</span>
+    </a>
+
+    <!-- Inicializar Iconos -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
